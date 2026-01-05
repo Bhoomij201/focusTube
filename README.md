@@ -37,4 +37,30 @@ This project was built to solve a real-life problem: *opening YouTube for study 
 
 ---
 
+---
+
+## ⚙️ How to Install (Load Unpacked Extension)
+
+1. Clone or download this repository
+2. Open Google Chrome
+3. Go to:
+4. Enable **Developer Mode** (top-right toggle)
+5. Click **Load unpacked**
+6. Select the `FocusTube` project folder
+7. Pin the extension from the toolbar
+
+✅ The extension is now ready to use.
+
+---
+
+## 🧪 How to Use
+
+1. Click the **FocusTube** extension icon
+2. Turn **Study Mode ON**
+3. Add your study-related YouTube channels (partial names supported)
+4. Open YouTube:
+- Allowed channels → ✅ Accessible
+- Other content → 🚫 Blocked
+
+---
 
